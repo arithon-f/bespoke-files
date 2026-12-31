@@ -5,7 +5,7 @@
 <h1 align="center">Bespoke Files</h1>
 
 <p align="center">
-  A single-pane file manager for Mac, built for the way you work in each folder.
+  A single-pane file manager for Mac.
 </p>
 
 <p align="center">
@@ -14,9 +14,20 @@
   &nbsp; · &nbsp; <a href="#build-from-source">Build from source</a>
 </p>
 
-<p align="center"><sub>macOS 14 or later &nbsp; · &nbsp; English and Spanish &nbsp; · &nbsp; Swift, AppKit and SwiftUI</sub></p>
+<p align="center"><sub>macOS 14 or later &nbsp; · &nbsp; English and Spanish &nbsp; · &nbsp; Swift, AppKit and SwiftUI &nbsp; · &nbsp; <a href="LICENSE">MIT License</a></sub></p>
 
 ![Bespoke Files in list view with tabs, a folder tree and a path bar](images/list.png)
+
+## Why I built it
+
+Bespoke Files is the file manager I built for myself. I couldn’t find one with quite the right combination of interface, features, and focus on single-pane browsing. So I made one.
+
+As the name suggests, it’s bespoke. I built it around what I like and what I actually use, so I’m not planning to add many more features. I’ll keep fixing bugs as I find them or as you [report them](https://github.com/arithon-f/bespoke-files/issues). Please do!
+
+I made this repository public because the app works too well to keep to myself. It felt like a waste not to share it with anyone who might want to use it or build on it.
+
+> [!NOTE]
+> I’m not a programmer. I vibe-coded this app. I use it every day, but I’ve only tested it on one Mac. Please keep backups of anything you can’t afford to lose.
 
 ## A different view for each folder
 
