@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>com.arithon.archivos</string>
+<key>CFBundleName</key><string>Bespoke Files</string>
+<key>CFBundleDisplayName</key><string>Bespoke Files</string>
+<key>CFBundleExecutable</key><string>Bespoke Files</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>29</string>
+<key>CFBundleShortVersionString</key><string>1.7</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleLocalizations</key><array><string>en</string><string>es</string></array>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSAppleEventsUsageDescription</key><string>Bespoke Files consulta y cierra las ventanas de Finder que redirige cuando la integración con Finder está activa.</string>
+<key>NSNetworkVolumesUsageDescription</key><string>Bespoke Files necesita acceder a tus unidades de red para mostrar y organizar tus archivos.</string>
+<key>NSRemovableVolumesUsageDescription</key><string>Bespoke Files necesita acceder a tus discos externos para mostrar y organizar tus archivos.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>Bespoke Files necesita acceder a Descargas para mostrar y organizar tus archivos.</string>
+<key>NSDesktopFolderUsageDescription</key><string>Bespoke Files necesita acceder al Escritorio para mostrar y organizar tus archivos.</string>
+<key>NSDocumentsFolderUsageDescription</key><string>Bespoke Files necesita acceder a Documentos para mostrar y organizar tus archivos.</string>
+<key>CFBundleDocumentTypes</key><array><dict>
+<key>CFBundleTypeName</key><string>Carpeta</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>LSItemContentTypes</key><array><string>public.folder</string></array>
+</dict></array>
+</dict></plist>

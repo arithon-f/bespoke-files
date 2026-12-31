@@ -1,0 +1,7 @@
+"Carpeta" = "Folder";
+"NSAppleEventsUsageDescription" = "Bespoke Files checks and closes the Finder windows it redirects while Finder integration is active.";
+"NSDesktopFolderUsageDescription" = "Bespoke Files needs access to your Desktop to display and organise files.";
+"NSDocumentsFolderUsageDescription" = "Bespoke Files needs access to Documents to display and organise files.";
+"NSDownloadsFolderUsageDescription" = "Bespoke Files needs access to Downloads to display and organise files.";
+"NSNetworkVolumesUsageDescription" = "Bespoke Files needs access to your network volumes to display and organise files.";
+"NSRemovableVolumesUsageDescription" = "Bespoke Files needs access to your external drives to display and organise files.";
