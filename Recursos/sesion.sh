@@ -1,4 +1,5 @@
 #!/bin/bash
+# SPDX-License-Identifier: MIT
 # Una tubería mantiene activa la prueba. Si Bespoke Files sale, incluso de forma inesperada, llega EOF.
 set -eu
 dominio="gui/$(id -u)"

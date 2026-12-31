@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Cadenas: cada clave que usa el código existe en los dos idiomas, con los mismos %@ y en orden."""
 import glob
 import re
@@ -21,7 +22,7 @@ def leer(idioma):
     tabla = {}
     ruta = f"Recursos/{idioma}.lproj/Localizable.strings"
     for i, linea in enumerate(open(ruta, encoding="utf8"), 1):
-        if not linea.strip():
+        if not linea.strip() or linea.strip() == "// SPDX-License-Identifier: MIT":
             continue
         m = LINEA.fullmatch(linea.strip())
         if not m:

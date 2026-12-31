@@ -1,4 +1,5 @@
 #!/bin/bash
+# SPDX-License-Identifier: MIT
 # Todos los comandos que afectan preferencias y agentes son dobles locales.
 set -euo pipefail
 cd "$(dirname "$0")/.."

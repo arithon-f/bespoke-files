@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import AppKit
 
 // Un archivo de la lista o la cuadrícula para VoiceOver. `Panel` los crea al pedirlos y los

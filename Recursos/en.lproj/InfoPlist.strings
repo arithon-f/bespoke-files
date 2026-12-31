@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 "Carpeta" = "Folder";
 "NSAppleEventsUsageDescription" = "Bespoke Files checks and closes the Finder windows it redirects while Finder integration is active.";
 "NSDesktopFolderUsageDescription" = "Bespoke Files needs access to your Desktop to display and organise files.";

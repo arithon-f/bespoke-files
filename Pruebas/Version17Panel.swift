@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import AppKit
 
 // Arrastre sintético con la máscara que AppKit entregaría según las teclas.

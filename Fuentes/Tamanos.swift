@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import Foundation
 
 /// Calcula de forma asíncrona el tamaño real de paquetes (.app, .rtfd) y, cuando el usuario

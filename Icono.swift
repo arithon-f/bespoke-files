@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import AppKit
 
 let imagen = NSImage(size: NSSize(width: 1024, height: 1024))

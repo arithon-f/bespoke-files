@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import AppKit
 
 // Arrastre sintético para probar la decisión de soltar sin iniciar una sesión de arrastre real.
